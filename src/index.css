@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --color-clay: #A0522D;
+  --color-sand: #F4E4C1;
+  --color-moss: #4B5320;
+  --color-stone: #918E85;
+  --color-hot-orange: #FF6B35;
+  --color-hot-pink: #FF1493;
+  --color-lime: #32CD32;
+  
+  --font-family-mono: 'Space Mono', monospace;
+  --font-family-display: 'Bebas Neue', sans-serif;
+  
+  --shadow-brutal: 6px 6px 0px 0px rgba(0,0,0,1);
+  --shadow-brutal-sm: 3px 3px 0px 0px rgba(0,0,0,1);
+  --shadow-brutal-lg: 10px 10px 0px 0px rgba(0,0,0,1);
+}
+
+@layer base {
+  body {
+    @apply bg-sand text-black font-mono;
+  }
+}
+
+@layer components {
+  .brutal-card {
+    @apply bg-white border-4 border-black shadow-brutal hover:shadow-brutal-lg transition-all duration-200 hover:-translate-y-1;
+  }
+  
+  .brutal-button {
+    @apply px-6 py-3 bg-hot-orange text-white font-bold border-4 border-black shadow-brutal-sm hover:shadow-brutal active:shadow-none active:translate-x-1 active:translate-y-1 transition-all duration-100 uppercase tracking-wider;
+  }
+  
+  .brutal-input {
+    @apply px-4 py-3 bg-white border-4 border-black focus:outline-none focus:ring-4 focus:ring-hot-pink/50 placeholder-stone;
+  }
+  
+  .brutal-tag {
+    @apply px-3 py-1 bg-lime text-black font-bold border-2 border-black uppercase text-xs tracking-wider;
+  }
+  
+  .brutal-sidebar {
+    @apply bg-clay border-r-4 border-black shadow-brutal;
+  }
+}
